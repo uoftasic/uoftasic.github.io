@@ -15,6 +15,7 @@ specs:
   Shuttle: TTSKY26b
   Die area: 1 × 1 tile
   Architecture: 2 × 2 PE mesh
+  Clock: 50 MHz
   Data width: 8 bit
   ALU operations: add · sub · mul
   Configuration: 24-bit serial bitstream
