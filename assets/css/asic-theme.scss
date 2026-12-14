@@ -755,6 +755,21 @@ a { color: var(--blue); }
   .row__meta { justify-self: start; }
 }
 
+/* Touch targets: at least 44px tall on phones and small tablets. Desktop keeps
+   its tighter spacing. The masthead's padding shrinks by as much as the brand
+   grows, so the bar stays the same height. */
+@media (max-width: 767px) {
+  .masthead__inner { padding-top: 7px; padding-bottom: 7px; }
+  .brand { min-height: 44px; }
+  .nav-burger { min-width: 44px; min-height: 44px; justify-content: center; align-items: center; padding: 0; }
+  .nav__link { min-height: 44px; }
+
+  .sechead a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  .footer__col li { margin: 0; }
+  .footer__col a { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
