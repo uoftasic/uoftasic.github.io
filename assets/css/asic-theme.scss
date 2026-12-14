@@ -214,8 +214,9 @@ a { color: var(--blue); }
   color: #A8B8D2;
 }
 
-/* Dim the dash so the two facts read as the content and the separator does not. */
-.hero__caption-sep { color: #61748F; padding: 0 2px; }
+/* Dim the dash so the two facts read as the content and the separator does not.
+   #8FA3C4 is the footer's muted text: 4.6:1 on U of T Blue, so it still passes AA. */
+.hero__caption-sep { color: #8FA3C4; padding: 0 2px; }
 
 /* The band is full-bleed but its text must line up with the shell, like
    everything else on the page. */
