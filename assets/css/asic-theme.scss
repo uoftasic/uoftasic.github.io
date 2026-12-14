@@ -267,6 +267,10 @@ a { color: var(--blue); }
   flex-wrap: wrap;
 }
 
+/* Title and dek share one measure, so their right edges line up with
+   each other instead of the dek stopping well short of the title. */
+.pagehead { --pagehead-measure: 56rem; }
+
 .pagehead h1 {
   font-weight: 800;
   font-variation-settings: "wdth" 112;
@@ -274,7 +278,7 @@ a { color: var(--blue); }
   letter-spacing: -0.03em;
   line-height: 1;
   margin: 0 0 16px;
-  max-width: 20ch;
+  max-width: var(--pagehead-measure);
   text-wrap: balance;
 }
 
@@ -284,7 +288,8 @@ a { color: var(--blue); }
   line-height: 1.5;
   color: var(--ink-2);
   margin: 0 0 28px;
-  max-width: 56ch;
+  max-width: var(--pagehead-measure);
+  text-wrap: pretty;
 }
 
 /* ---------- article + spec rail ---------- */
