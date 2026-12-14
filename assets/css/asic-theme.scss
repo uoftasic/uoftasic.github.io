@@ -22,7 +22,7 @@
   --paper-2: #F2F4F7;  /* cool grey, biased toward the accent */
   --ink:     #14171F;
   --ink-2:   #4C5462;
-  --ink-3:   #828B9B;
+  --ink-3:   #666F80;  /* 4.6:1 on --paper-2, so chips and labels pass WCAG AA */
   --rule:    #DDE2EA;
   --rule-2:  #ECEFF4;
 
@@ -529,6 +529,12 @@ a { color: var(--blue); }
   .row__media--empty { width: 132px; height: 89px; }
 }
 
+/* On a phone the placeholder would be a full-width blank box above the title;
+   it only earns its space as a column slot beside the text. */
+@media (max-width: 859px) {
+  .row__media--none { display: none; }
+}
+
 .row__title {
   font-weight: 700;
   font-size: 21px;
@@ -657,6 +663,10 @@ a { color: var(--blue); }
 }
 
 .postnav__link--next { text-align: right; }
+
+/* The first and last posts have one neighbour; without this the empty grid
+   cell shows the rule colour as a grey box. */
+.postnav__link:only-child { grid-column: 1 / -1; }
 
 .postnav__label {
   display: block;

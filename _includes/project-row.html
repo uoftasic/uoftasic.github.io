@@ -1,6 +1,6 @@
 {%- assign p = include.project -%}
 <article class="row">
-  <a class="row__media" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
+  <a class="row__media{% unless p.render %} row__media--none{% endunless %}" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
     {% if p.render %}
       <img src="{{ p.render | relative_url }}" alt="" loading="lazy" width="760" height="512">
     {% else %}
