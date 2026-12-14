@@ -6,6 +6,6 @@ main:
     url: /blog/
   - title: "About"
     url: /about/
-  - title: "Join"
+  - title: "Join the team"
     url: /join/
     cta: true

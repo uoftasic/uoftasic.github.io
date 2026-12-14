@@ -227,23 +227,19 @@ a { color: var(--blue); }
   padding: 0 var(--gutter);
 }
 
+/* Hero buttons are secondary to the navy "Join the team" in the masthead, so
+   both share one outlined style rather than competing for attention. */
 .btn {
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
   padding: 12px 22px;
   border-radius: 2px;
-  background: var(--yellow);
-  color: #1A2033;
-  border: 1px solid var(--yellow);
-  &:hover { background: #ffd426; }
-}
-
-.btn--ghost {
   background: transparent;
   color: #fff;
-  border-color: rgba(255,255,255,0.45);
+  border: 1px solid rgba(255,255,255,0.45);
   &:hover { background: rgba(255,255,255,0.1); }
+  &:focus-visible { outline-color: #fff; }
 }
 
 /* ---------- page headers ---------- */
