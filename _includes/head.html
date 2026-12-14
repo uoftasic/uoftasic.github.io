@@ -9,5 +9,11 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap">
+{%- comment -%}
+Only what the stylesheet uses: Archivo at widths 100-115 (masthead, page and
+hero titles) and weights 400-800; Newsreader upright 400-700 plus italic 400
+for <em> in posts. Leaving out Newsreader's optical-size axis cuts its files
+from about 280 KB to about 80 KB.
+{%- endcomment %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..800&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,wght@0,400..700;1,400&display=swap">
 <link rel="stylesheet" href="{{ '/assets/css/asic-theme.css' | relative_url }}">
