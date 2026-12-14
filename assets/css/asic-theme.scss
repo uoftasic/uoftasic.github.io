@@ -507,6 +507,7 @@ a { color: var(--blue); }
 
 @media (min-width: 860px) {
   .row { grid-template-columns: 132px minmax(0, 1fr) auto; align-items: start; }
+  .row--nomedia { grid-template-columns: minmax(0, 1fr) auto; }
 }
 
 .row__media {
@@ -516,24 +517,6 @@ a { color: var(--blue); }
 
 @media (min-width: 860px) {
   .row__media img { width: 132px; height: 89px; }
-}
-
-.row__media--empty {
-  display: block;
-  width: 100%;
-  height: 118px;
-  background: var(--paper-2);
-  border: 1px dashed var(--rule);
-}
-
-@media (min-width: 860px) {
-  .row__media--empty { width: 132px; height: 89px; }
-}
-
-/* On a phone the placeholder would be a full-width blank box above the title;
-   it only earns its space as a column slot beside the text. */
-@media (max-width: 859px) {
-  .row__media--none { display: none; }
 }
 
 .row__title {
