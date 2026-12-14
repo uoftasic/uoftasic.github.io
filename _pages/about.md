@@ -68,22 +68,22 @@ backbone of IC design, we maintain open-source CAD tools including
 UCalgary and York, on the Canadian Microelectronics Undergraduate eXpo, an
 undergraduate-focused IC design conference targeting Summer 2027 in Toronto.
 
-**Operations, merch & content** — subteams spanning Webmaster, Sponsorship,
-Treasurer, Secretary, Merch and UGC Content that grow how the world encounters
+**Operations, merch & content** — subteams for Webmaster, Sponsorship, Treasurer,
+Secretary, Merch and UGC Content, which grow how the world encounters
 undergraduate IC design at U of T.
 
 ## The team
 
 The team is led by **Vraj Prajapati** and **Saptarshi Talukdar**, with project leads
 and subteam directors across our technical chips, Education, IC Hackathon, CanMUX,
-Webmaster, Sponsorship, Merch and Content teams. Full organizational details live in
-our public handbook at [docs.uoftasic.com](https://docs.uoftasic.com).
+Webmaster, Sponsorship, Merch and Content teams. The full organization is in our
+public handbook at [docs.uoftasic.com](https://docs.uoftasic.com).
 
 We have grown to over 100 registered undergraduate members. Our first processor,
 [SimProc]({{ '/projects/simproc/' | relative_url }}), taped out on **TTSKY25b** and
-has returned from the fab for bring-up, followed by
+has returned from the fab for bring-up.
 [tinyCGRA]({{ '/projects/tinycgra/' | relative_url }}) and
-[PCS Lite]({{ '/projects/pcs-lite/' | relative_url }}) on **TTSKY26b**, with nine
-more hardware projects currently in active design.
+[PCS Lite]({{ '/projects/pcs-lite/' | relative_url }}) followed on **TTSKY26b** and are
+still in fabrication. Nine more hardware projects are in active design.
 
 Interested in joining? See [Get involved]({{ '/join/' | relative_url }}).

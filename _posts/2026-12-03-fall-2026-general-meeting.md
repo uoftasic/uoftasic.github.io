@@ -1,6 +1,6 @@
 ---
-title: "Fall 2026 General Meeting: ten projects, new teams, and what's next"
-excerpt: "Recording, slides and recap from our December 3 general meeting — celebrating SimProc's return from the fab, showcasing ten active projects, and launching new teams for 2027."
+title: "Fall 2026 General Meeting: ten projects and new teams for 2027"
+excerpt: "Recording, slides and recap from our December 3 general meeting, where we marked SimProc's return from the fab, presented ten active projects and opened new teams for 2027."
 tags:
   - general-meeting
   - projects
@@ -15,7 +15,7 @@ The full presentation deck is available on [Google Drive](https://drive.google.c
 
 ## Fall 2026 by the numbers
 
-Since opening membership to anyone at U of T with no prior tapeout experience required, the team has grown past **100+ registered members** (roughly 150 on our roster):
+Since opening membership to anyone at U of T with no prior tapeout experience required, the team has grown to **100+ registered members** (roughly 150 on our roster):
 
 - **Sep 10 — Fall Kickoff** (~75 students) onboarding new members across tracks.
 - **Weekly IC Jam Seshes** — ten Sunday drop-in build sessions in Bahen (with session #11 on Dec 6 wrapping up the year), where project teams sit side by side to write RTL, draw schematics and debug layouts.
@@ -24,7 +24,7 @@ Since opening membership to anyone at U of T with no prior tapeout experience re
 
 ## Ten projects on the bench and in design
 
-Our first chip, **[SimProc](/projects/simproc/)**, just arrived back from SkyWater on its Tiny Tapeout demo board — kicking off post-silicon bring-up — while **[tinyCGRA](/projects/tinycgra/)** and **[PCS Lite](/projects/pcs-lite/)** remain in fabrication on `TTSKY26b`. Alongside bring-up, project leads presented nine active hardware designs spanning every corner of IC engineering:
+Our first chip, **[SimProc](/projects/simproc/)**, has just come back from SkyWater on its Tiny Tapeout demo board, and post-silicon bring-up has started. **[tinyCGRA](/projects/tinycgra/)** and **[PCS Lite](/projects/pcs-lite/)** are still in fabrication on `TTSKY26b`. Project leads also presented nine active hardware designs across digital, analog, mixed-signal, RF and power work:
 
 | Project | Track | What it is |
 |---|---|---|
@@ -39,11 +39,11 @@ Our first chip, **[SimProc](/projects/simproc/)**, just arrived back from SkyWat
 | [Protocol Emulator (PEm)](/projects/protocol-emulator/) | Digital | Four-core programmable protocol ASIC for the Jane Street ASIC Challenge (Jan 18 deadline) |
 | [Sentry](/projects/sentry/) | Digital · Security | Real-time hardware ransomware detector sitting in the storage datapath |
 
-Got a chip idea of your own? Our **Design Kompetition** accepts project proposals on a rolling basis year-round — check our [project proposal guide](/join/#proposing-a-project) or the [team handbook](https://docs.uoftasic.com).
+If you have a chip idea of your own, the **Design Kompetition** accepts project proposals year-round on a rolling basis. See our [project proposal guide](/join/#proposing-a-project) or the [team handbook](https://docs.uoftasic.com).
 
 ## New teams and open roles
 
-Not every contribution requires writing Verilog or drawing polygons. At the GM we opened four new subteams and four core operations roles — all open to any student via our [Discord]({{ site.organisation.discord }}):
+Not every role involves writing Verilog or drawing polygons. At the GM we opened four new subteams and four core operations roles, all open to any student through our [Discord]({{ site.organisation.discord }}):
 
 - **SimProc Bring-up Team** — power up, script and characterize our first physical silicon (see our [bring-up announcement](/blog/simproc-silicon-back/)).
 - **Hackathon Planning Team** — organizing IC Hackathon 2027 for Winter Reading Week (Feb 15–19, 2027) on St. George campus.
@@ -54,11 +54,11 @@ Not every contribution requires writing Verilog or drawing polygons. At the GM w
 
 ## Education and tooling
 
-We also walked through our self-paced curriculum at [edu.uoftasic.com](https://edu.uoftasic.com) — now up to **12 live open-source courses** across Core, Analog and Digital tracks, supported by the UofT ASIC Workbench — as well as the custom open-source analog EDA tooling built by members this fall.
+We also walked through our self-paced curriculum at [edu.uoftasic.com](https://edu.uoftasic.com), which now has **12 live open-source courses** across Core, Analog and Digital tracks and runs on the UofT ASIC Workbench, and through the custom open-source analog EDA tools that members built this fall.
 
 ## Guest spotlights
 
 Two guests joined the GM to share national opportunities for undergraduate chip designers:
 
-- **CSSIC 2027 (Mattias Zeni)** — the **Canadian Student Semiconductor Industry Conference**, taking place **January 22, 2027** at Nokia's Ottawa campus in Kanata North. Features keynotes (including Ranovus CEO Hamid Arabzadeh and CPFC Director General Dr. Velko Tzolov), Ciena R&D lab tours, recruiting from Ciena, Nokia, Astera Labs, Marvell, Qualcomm and CPFC, buses and hotel included from Toronto (~$75 entry fee), plus the two-week **#Hacks27 FPGA Networking Challenge** with Nokia and Fidus Systems kicking off January 6. Apply at [cssic.ca/apply](https://cssic.ca/apply).
+- **CSSIC 2027 (Mattias Zeni)** — the **Canadian Student Semiconductor Industry Conference**, on **January 22, 2027** at Nokia's Ottawa campus in Kanata North. The day has keynotes (including Ranovus CEO Hamid Arabzadeh and CPFC Director General Dr. Velko Tzolov), Ciena R&D lab tours, recruiting from Ciena, Nokia, Astera Labs, Marvell, Qualcomm and CPFC, buses and hotel included from Toronto (~$75 entry fee), plus the two-week **#Hacks27 FPGA Networking Challenge** with Nokia and Fidus Systems kicking off January 6. Apply at [cssic.ca/apply](https://cssic.ca/apply).
 - **Tape Out (Shehroz)** — a free 6 AM ET weekday semiconductor supply chain brief and Friday *First Chip Jobs Weekly* board read by ~1,000 industry engineers and students, with an open offer to feature UofT ASIC student tapeouts. Subscribe at [tapeout.substack.com](https://tapeout.substack.com).

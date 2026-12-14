@@ -18,7 +18,7 @@ Any student can join as a member and work on whichever initiatives interest them
 
 ## Teams and open roles
 
-Beyond our ten active [hardware and chip projects]({{ '/projects/' | relative_url }}), we welcome students across non-technical and operational teams — no chip design experience required:
+Beyond our ten active [hardware and chip projects]({{ '/projects/' | relative_url }}), we have non-technical and operations teams that need no chip design experience:
 
 - **Event & community teams** — IC Hackathon Planning Team, CanMUX Conference Team, Merch Team and UGC Content Team
 - **Operations & directorships** — Treasurer, Secretary, Webmaster and Sponsorship Team, recruited on a rolling basis
@@ -29,8 +29,8 @@ To apply for a directorship or operations role, message the team leads on Discor
 
 The Design Kompetition accepts project proposals on a rolling basis. A proposal
 covers milestones, development structure, director involvement, and technical
-documentation referencing existing designs — see our [public handbook](https://docs.uoftasic.com) for the full guide. Once selected, you onboard onto the
-project and work toward a tapeout milestone — see
+documentation referencing existing designs. The full guide is in our [public handbook](https://docs.uoftasic.com). Once selected, you onboard onto the
+project and work toward a tapeout milestone; see
 [Projects]({{ '/projects/' | relative_url }}) for what that produces.
 
 ## Reach us

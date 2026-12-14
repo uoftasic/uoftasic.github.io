@@ -16,15 +16,15 @@ specs:
   Lead: Realayan Ali
 ---
 
-PulseGPU (also known as **openGPU**) aims to bring a modular, open-source ecosystem to graphics hardware the way RISC-V did for CPUs. Built from parameterized RTL blocks that can scale across FPGAs — or target an ASIC flow — features and pixel pipelines can be added or stripped out to trade off power, performance and area (PPA).
+PulseGPU (also known as **openGPU**) aims to bring a modular, open-source ecosystem to graphics hardware the way RISC-V did for CPUs. It is built from parameterized RTL blocks that scale across FPGAs or can target an ASIC flow, so features and pixel pipelines can be added or stripped out to trade off power, performance and area (PPA).
 
 ## Current capabilities
 
-PulseGPU is already hardware-validated on live FPGA boards rather than simulation alone:
+PulseGPU already runs on real FPGA boards:
 
 - **OpenGL 1.5 compliance** — full fixed-function 3D pipeline verified functionally across synthetic test scenes and real-world game workloads.
 - **Live Quake II gameplay** — running directly on FPGA hardware, optimized from an initial ~30 FPS bring-up to **119 FPS at 1080p**.
-- **Driver stack** — custom Linux kernel/userspace drivers are running today, with generalized **Mesa** drivers for Linux and Windows functionally near-complete to unlock standard OpenGL and GLSL shader tooling.
+- **Driver stack** — custom Linux kernel/userspace drivers are running today, and generalized **Mesa** drivers for Linux and Windows are functionally near-complete; they will open up standard OpenGL and GLSL shader tooling.
 - **Custom PCIe carrier PCB** — a dedicated PCIe expansion card carrying the ~$350 AMD/Xilinx **Kria K26** SoM is in design to turn PulseGPU into an affordable desktop development card.
 
 ## Fill-rate benchmarks

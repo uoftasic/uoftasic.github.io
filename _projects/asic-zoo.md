@@ -21,7 +21,7 @@ ASIC Zoo is UofT ASIC's flagship analog initiative: **twelve independent student
 
 ## Shared chip architecture
 
-A Tiny Tapeout analog project supports up to 2 × 2 tiles (334.88 µm × 225.76 µm, leaving roughly 72,250 µm² inside the power stripes). ASIC Zoo reserves 30 % of that area for shared infrastructure and splits the remaining 70 % into a **4 × 3 grid of 80 µm × 50 µm (4,000 µm²) slots**, with top-level integration routed over the cells on Metal 4:
+A Tiny Tapeout analog project supports up to 2 × 2 tiles (334.88 µm × 225.76 µm, of which roughly 72,250 µm² lies inside the power stripes). ASIC Zoo reserves 30 % of that area for shared infrastructure and splits the remaining 70 % into a **4 × 3 grid of 80 µm × 50 µm (4,000 µm²) slots**, with top-level integration routed over the cells on Metal 4:
 
 - **Digital selector & analog multiplexer** connecting the active circuit's analog terminals to the chip's pins through output buffers.
 - **Calibration bypass channel** routed directly through the multiplexer so students can measure mux resistance and capacitance on silicon and de-embed it from their own measurements.

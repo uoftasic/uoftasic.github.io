@@ -20,7 +20,7 @@ specs:
   Leads: Darshan Kasundra, Michel Herrera
 ---
 
-CrossWalk is a beginner-accessible mixed-signal project taking an **8-bit successive-approximation register (SAR) analog-to-digital converter** from specification to silicon on SkyWater **SKY130A** through Tiny Tapeout. Designed so first- and second-year undergraduates can own clear analog or digital blocks, the team splits cleanly across analog schematic/layout and digital RTL/verification subteams.
+CrossWalk is a beginner-accessible mixed-signal project taking an **8-bit successive-approximation register (SAR) analog-to-digital converter** from specification to silicon on SkyWater **SKY130A** through Tiny Tapeout. It is designed so that first- and second-year undergraduates can each own a clearly bounded analog or digital block, and the team splits into analog schematic/layout and digital RTL/verification subteams.
 
 ## Four-block architecture
 

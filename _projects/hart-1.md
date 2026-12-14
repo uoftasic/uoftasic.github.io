@@ -17,7 +17,7 @@ specs:
   RTL: Verilog / SystemVerilog
 ---
 
-HART-1 is UofT ASIC's flagship digital design project: a crowd-sourced **RISC-V microcontroller** designed and verified by undergraduate students for open-source fabrication. Rather than taping out yet another bare processor core, HART-1 turns a silicon-proven CPU into a usable microcontroller by surrounding it with student-designed peripherals — UART, SPI, PWM, I2C, timers, or custom accelerator and bus blocks.
+HART-1 is UofT ASIC's flagship digital design project: a crowd-sourced **RISC-V microcontroller** designed and verified by undergraduate students for open-source fabrication. Instead of taping out another bare processor core, HART-1 makes a silicon-proven CPU into a usable microcontroller by adding student-designed peripherals: UART, SPI, PWM, I2C, timers, or custom accelerator and bus blocks.
 
 ## Starting from silicon-proven RTL
 

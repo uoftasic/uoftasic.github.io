@@ -19,7 +19,7 @@ specs:
   Leads: Andrew Tan, Ilia Javan
 ---
 
-Sentry is a real-time **hardware ransomware detector** targeting Tiny Tapeout SKY130 silicon. Rather than relying on host-side antivirus software — which a compromised operating system can disable and which consumes substantial CPU cycles — Sentry sits directly in the storage datapath alongside the storage controller. Running in dedicated hardware gives it OS isolation, deterministic low-latency monitoring and a minimal power footprint.
+Sentry is a real-time **hardware ransomware detector** targeting Tiny Tapeout SKY130 silicon. Host-side antivirus software can be disabled by a compromised operating system and consumes substantial CPU cycles. Sentry instead sits directly in the storage datapath, alongside the storage controller. Running in dedicated hardware gives it OS isolation, deterministic low-latency monitoring and a minimal power footprint.
 
 ## Detection pipeline
 
@@ -35,7 +35,7 @@ Sentry inspects a compact stream of block-level storage metadata without stallin
 
 ## Current progress and roadmap
 
-Storage I/O-based ransomware classifiers in academic literature reach **96–99 %** detection accuracy. Sentry's first end-to-end **Python reference prototype** currently reaches **75 %** accuracy, giving the team a fast software loop to refine feature extraction and compact decision-tree weights before locking hardware parameters.
+Storage I/O-based ransomware classifiers in academic literature reach **96–99 %** detection accuracy. Sentry's first end-to-end **Python reference prototype** currently reaches **75 %** accuracy. It gives the team a fast software loop for refining feature extraction and compact decision-tree weights before locking hardware parameters.
 
 | Milestone | Status |
 |---|---|

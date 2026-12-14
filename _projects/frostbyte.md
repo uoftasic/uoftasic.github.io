@@ -18,9 +18,9 @@ specs:
   Leads: Christoph Kassir, Muhammad
 ---
 
-Frostbyte is an RF and cryogenic analog IC project designing an **ultra-low-noise amplifier (ULNA)** for quantum readout chains. Millimeter-wave qubits operating at **20 mK** emit extremely weak readout signals sitting close to the noise floor; a cryogenic SiGe LNA placed at an intermediate **0.8 K** stage must amplify those signals cleanly — adding as little noise and dissipating as little power as possible — before room-temperature (300 K) down-conversion and digitization.
+Frostbyte is an RF and cryogenic analog IC project designing an **ultra-low-noise amplifier (ULNA)** for quantum readout chains. Millimeter-wave qubits operating at **20 mK** give off very weak readout signals close to the noise floor. A cryogenic SiGe LNA at an intermediate **0.8 K** stage has to amplify them while adding as little noise and dissipating as little power as possible, before down-conversion and digitization at room temperature (300 K).
 
-Frostbyte is also one of UofT ASIC's first projects exploring an industry closed-source process node alongside open-source silicon: the team is working with **Prof. Liscidini** and CMC Microsystems to arrange academic access to **Cadence Virtuoso** and a **SiGe HBT BiCMOS** PDK.
+Frostbyte is also one of the first UofT ASIC projects to use a closed-source industry process node alongside open-source silicon: the team is working with **Prof. Liscidini** and CMC Microsystems to arrange academic access to **Cadence Virtuoso** and a **SiGe HBT BiCMOS** PDK.
 
 ## Reference topology and design goals
 
