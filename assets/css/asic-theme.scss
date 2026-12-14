@@ -214,8 +214,9 @@ a { color: var(--blue); }
   color: #A8B8D2;
 }
 
-/* Dim the dash so the two facts read as the content and the separator does not. */
-.hero__caption-sep { color: #61748F; padding: 0 2px; }
+/* Dim the dash so the two facts read as the content and the separator does not.
+   #8FA3C4 is the footer's muted text: 4.6:1 on U of T Blue, so it still passes AA. */
+.hero__caption-sep { color: #8FA3C4; padding: 0 2px; }
 
 /* The band is full-bleed but its text must line up with the shell, like
    everything else on the page. */
@@ -226,23 +227,19 @@ a { color: var(--blue); }
   padding: 0 var(--gutter);
 }
 
+/* Hero buttons are secondary to the navy "Join the team" in the masthead, so
+   both share one outlined style rather than competing for attention. */
 .btn {
   font-size: 14px;
   font-weight: 600;
   text-decoration: none;
   padding: 12px 22px;
   border-radius: 2px;
-  background: var(--yellow);
-  color: #1A2033;
-  border: 1px solid var(--yellow);
-  &:hover { background: #ffd426; }
-}
-
-.btn--ghost {
   background: transparent;
   color: #fff;
-  border-color: rgba(255,255,255,0.45);
+  border: 1px solid rgba(255,255,255,0.45);
   &:hover { background: rgba(255,255,255,0.1); }
+  &:focus-visible { outline-color: #fff; }
 }
 
 /* ---------- page headers ---------- */
@@ -312,11 +309,9 @@ a { color: var(--blue); }
 }
 
 .rail__title {
-  font-family: var(--mono);
-  font-size: 9.5px;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
   color: var(--ink);
   padding-bottom: 8px;
   border-bottom: 1px solid var(--rule);
@@ -339,10 +334,8 @@ a { color: var(--blue); }
 }
 
 .rail__list dt {
-  font-family: var(--mono);
-  font-size: 9.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 13px;
+  line-height: 1.4;
   color: var(--ink-3);
   margin: 0 0 2px;
 }
@@ -386,6 +379,9 @@ a { color: var(--blue); }
   }
 
   a { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+  /* Links in a datasheet table would otherwise take the table's mono face and
+     look like a third kind of link; set them in the prose face instead. */
+  td a { font-family: var(--serif); font-size: 15px; }
   strong { font-weight: 700; }
   ul, ol { margin: 0 0 1.15em; padding-left: 1.2em; }
   li { margin: 0 0 0.35em; }
@@ -464,6 +460,9 @@ a { color: var(--blue); }
   margin: 0 0 1.5em;
   border: 1px solid var(--rule);
   iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  /* Focus moves into a cross-origin frame we cannot style, so show the ring
+     on the wrapper while the player has focus. */
+  &:focus-within { outline: 2px solid var(--blue); outline-offset: 2px; }
 }
 
 /* KaTeX: keep long display equations inside their own scroll box */
@@ -480,12 +479,13 @@ a { color: var(--blue); }
   margin: 46px 0 2px;
   border-bottom: 2px solid var(--ink);
 
+  /* A real heading, sized above the 21px row titles it introduces. */
   h2 {
-    font-weight: 700;
+    font-weight: 800;
     font-variation-settings: "wdth" 100;
-    font-size: 13px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-size: 28px;
+    line-height: 1.1;
+    letter-spacing: -0.022em;
     margin: 0;
   }
 
@@ -506,6 +506,7 @@ a { color: var(--blue); }
 
 @media (min-width: 860px) {
   .row { grid-template-columns: 132px minmax(0, 1fr) auto; align-items: start; }
+  .row--nomedia { grid-template-columns: minmax(0, 1fr) auto; }
 }
 
 .row__media {
@@ -515,24 +516,6 @@ a { color: var(--blue); }
 
 @media (min-width: 860px) {
   .row__media img { width: 132px; height: 89px; }
-}
-
-.row__media--empty {
-  display: block;
-  width: 100%;
-  height: 118px;
-  background: var(--paper-2);
-  border: 1px dashed var(--rule);
-}
-
-@media (min-width: 860px) {
-  .row__media--empty { width: 132px; height: 89px; }
-}
-
-/* On a phone the placeholder would be a full-width blank box above the title;
-   it only earns its space as a column slot beside the text. */
-@media (max-width: 859px) {
-  .row__media--none { display: none; }
 }
 
 .row__title {
@@ -670,10 +653,7 @@ a { color: var(--blue); }
 
 .postnav__label {
   display: block;
-  font-family: var(--mono);
-  font-size: 9.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 13px;
   color: var(--ink-3);
   margin-bottom: 5px;
 }
@@ -704,12 +684,10 @@ a { color: var(--blue); }
 
 .footer__col {
   h2 {
-    font-family: var(--mono);
-    font-size: 9.5px;
-    font-weight: 500;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: #8FA3C4;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #fff;
     margin: 0 0 12px;
   }
   ul { list-style: none; margin: 0; padding: 0; }
@@ -779,7 +757,23 @@ a { color: var(--blue); }
   .prose { font-size: 16.5px; }
   .prose h2 { font-size: 20px; }
   .sechead { margin-top: 36px; }
+  .sechead h2 { font-size: 24px; }
   .row__meta { justify-self: start; }
+}
+
+/* Touch targets: at least 44px tall on phones and small tablets. Desktop keeps
+   its tighter spacing. The masthead's padding shrinks by as much as the brand
+   grows, so the bar stays the same height. */
+@media (max-width: 767px) {
+  .masthead__inner { padding-top: 7px; padding-bottom: 7px; }
+  .brand { min-height: 44px; }
+  .nav-burger { min-width: 44px; min-height: 44px; justify-content: center; align-items: center; padding: 0; }
+  .nav__link { min-height: 44px; }
+
+  .sechead a { display: inline-flex; align-items: center; min-height: 44px; }
+
+  .footer__col li { margin: 0; }
+  .footer__col a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

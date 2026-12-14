@@ -1,12 +1,14 @@
 {%- assign p = include.project -%}
-<article class="row">
-  <a class="row__media{% unless p.render %} row__media--none{% endunless %}" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
-    {% if p.render %}
+{%- comment -%}
+A project with no render gets no media column at all, so its text takes the
+full width instead of sitting beside an empty placeholder box.
+{%- endcomment -%}
+<article class="row{% unless p.render %} row--nomedia{% endunless %}">
+  {% if p.render %}
+    <a class="row__media" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
       <img src="{{ p.render | relative_url }}" alt="" loading="lazy" width="760" height="512">
-    {% else %}
-      <span class="row__media--empty"></span>
-    {% endif %}
-  </a>
+    </a>
+  {% endif %}
   <div class="row__body">
     <h3 class="row__title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
     <p class="row__summary">{{ p.summary }}</p>

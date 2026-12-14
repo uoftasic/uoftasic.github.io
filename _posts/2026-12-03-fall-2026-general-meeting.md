@@ -24,7 +24,7 @@ Since opening membership to anyone at U of T with no prior tapeout experience re
 
 ## Ten projects on the bench and in design
 
-Our first chip, **[SimProc](/projects/simproc/)**, has just come back from SkyWater on its Tiny Tapeout demo board, and post-silicon bring-up has started. **[tinyCGRA](/projects/tinycgra/)** and **[PCS Lite](/projects/pcs-lite/)** are still in fabrication on `TTSKY26b`. Project leads also presented the other nine active hardware designs, across digital, analog, mixed-signal, RF and power work:
+Our first chip, [SimProc](/projects/simproc/), has just come back from SkyWater on its Tiny Tapeout demo board, and post-silicon bring-up has started. [tinyCGRA](/projects/tinycgra/) and [PCS Lite](/projects/pcs-lite/) are still in fabrication on `TTSKY26b`. Project leads also presented the other nine active hardware designs, across digital, analog, mixed-signal, RF and power work:
 
 | Project | Track | What it is |
 |---|---|---|
@@ -50,7 +50,7 @@ Not every role involves writing Verilog or drawing polygons. At the GM we opened
 - **CanMUX Conference Team** — building the Canadian Microelectronics Undergraduate eXpo with UWaterloo, York and UCalgary for Summer 2027 in Toronto.
 - **Merch Team (`#merch`)** — design team apparel and gear over the winter break; members vote in late January, and designers earn a **$50 commission** for every design selected for production.
 - **UGC Content Team (`#content`)** — producing approachable 16:9 explainers, 9:16 shorts and weekly IC memes inspired by 3Blue1Brown and Veritasium.
-- **Core operations roles** — **Treasurer** (~4 hr/wk), **Secretary** (~4 hr/wk), **Webmaster** (~3 hr/wk across `uoftasic.com` and `edu.uoftasic.com`), and **Sponsorship Team** (~3 hr/wk managing industry partnerships).
+- **Core operations roles** — **Treasurer** (~4&nbsp;hr/wk), **Secretary** (~4&nbsp;hr/wk), **Webmaster** (~3&nbsp;hr/wk across `uoftasic.com` and `edu.uoftasic.com`), and **Sponsorship Team** (~3&nbsp;hr/wk managing industry partnerships).
 
 ## Education and tooling
 

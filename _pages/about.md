@@ -86,4 +86,4 @@ has returned from the fab for bring-up.
 [PCS Lite]({{ '/projects/pcs-lite/' | relative_url }}) followed on **TTSKY26b** and are
 still in fabrication. Nine more hardware projects are in progress.
 
-Interested in joining? See [Get involved]({{ '/join/' | relative_url }}).
+Interested in joining? See [Join the team]({{ '/join/' | relative_url }}).
