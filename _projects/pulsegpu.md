@@ -29,7 +29,7 @@ PulseGPU already runs on real FPGA boards:
 
 ## Fill-rate benchmarks
 
-Scaling the number of pixel pipelines across both a mid-range **Kria K26** (~20 W) and a flagship **Agilex 7** FPGA demonstrates peak textured fill rates surpassing contemporary fixed-function and early programmable GPUs:
+Scaling the number of pixel pipelines across both a mid-range **Kria K26** (~20 W) and a flagship **Agilex 7** FPGA gives peak textured fill rates from 1.0 to 10.4 Gpx/s. The 8- and 10-pipe Agilex 7 builds pass the GeForce 6800 Ultra (2004); no configuration reaches the GeForce 8800 GTX (2006):
 
 | GPU / Configuration | Peak textured fill (Gpx/s) |
 |---|---:|

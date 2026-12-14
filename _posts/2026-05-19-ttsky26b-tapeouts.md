@@ -1,5 +1,5 @@
 ---
-title: "Two more chips on silicon: tinyCGRA and PCS Lite on TTSKY26b"
+title: "Two more chips in fabrication: tinyCGRA and PCS Lite on TTSKY26b"
 excerpt: "In May 2026, two single-tile UofT ASIC designs went to fabrication on Tiny Tapeout TTSKY26b: a 2 × 2 reconfigurable array and an asynchronous 8b/10b SerDes."
 tags:
   - tapeout
@@ -20,8 +20,8 @@ Each chip fits in a single **1 × 1 Tiny Tapeout tile** (17,955 µm² die area),
 | Shuttle / PDK | TTSKY26b · SKY130 | TTSKY26b · SKY130 |
 | Tile area | 1 × 1 tile | 1 × 1 tile |
 | Clock domain(s) | Single clock | 66 MHz link / 10 MHz system |
-| Total instances | 2,315 | 2,458 |
-| Standard cells (excl. fill) | 1,536 | 1,215 |
+| Total instances (incl. fill, tap) | 2,315 | 2,458 |
+| Instances excl. fill (incl. tap) | 1,536 | 1,215 |
 | Core utilisation | 87.75 % | 76.31 % |
 | Routed wire length | 42,350 µm | 23,782 µm |
 | Vias | 10,933 | 6,806 |
@@ -37,6 +37,6 @@ Each chip fits in a single **1 × 1 Tiny Tapeout tile** (17,955 µm² die area),
 
 ![Re-inked SKY130 layout render of PCS Lite](/assets/projects/pcs-lite-die.png)
 
-[PCS Lite](/projects/pcs-lite/) implements a compact Physical Coding Sublayer across two asynchronous clock domains (**66 MHz** on the serial wire, **10 MHz** on the parallel system side), with 8b/10b encoding and decoding, asynchronous CDC FIFOs, a 10-bit serializer/deserializer, and an LTSSM arbiter sharing a half-duplex 8-bit bus. The repository already includes both a standalone MicroPython bring-up script for the Tiny Tapeout demo board's RP2040 and a 66 MHz FPGA test plan for when `TTSKY26b` silicon returns.
+[PCS Lite](/projects/pcs-lite/) implements a compact Physical Coding Sublayer across two asynchronous clock domains (**66 MHz** on the serial wire, **10 MHz** on the parallel system side), with 8b/10b encoding and decoding, asynchronous CDC FIFOs, a 10-bit serializer/deserializer, and an LTSSM arbiter sharing a half-duplex 8-bit bus. The repository already includes both a standalone MicroPython bring-up script for the Tiny Tapeout demo board's microcontroller and a 66 MHz FPGA test plan for when `TTSKY26b` silicon returns.
 
 That makes three student-designed UofT ASIC chips across two shuttles: **SimProc**, **tinyCGRA** and **PCS Lite**. More digital, analog, mixed-signal, RF and power designs are aiming at 2027 tapeouts.

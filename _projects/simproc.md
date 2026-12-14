@@ -15,7 +15,7 @@ specs:
   Shuttle: TTSKY25b
   Die area: 2 × 2 tiles
   Clock: 30 MHz
-  Standard cells: "9,199"
+  Total instances: "9,199 (incl. fill, tap)"
   Core utilisation: 59.94 %
   Wire length: 158,110 µm
   On-chip memory: 64 B

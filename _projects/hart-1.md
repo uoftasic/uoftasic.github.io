@@ -21,7 +21,7 @@ HART-1 is UofT ASIC's flagship digital design project: a crowd-sourced **RISC-V 
 
 ## Starting from silicon-proven RTL
 
-The CPU core is [TinyQV](https://github.com/MichaelBell/tinyQV) (specifically the `ttsky25a` branch, commit `baf7d4d`, which was already fabricated on Tiny Tapeout SKY25a and includes 16 interrupt inputs). Starting from a verified core lets contributors focus immediately on the two skills that dominate real industry chip design: **pre-silicon verification** and **peripheral / SoC integration**.
+The CPU core is [TinyQV](https://github.com/MichaelBell/tinyQV) (specifically the `ttsky25a` branch, commit `baf7d4d`, which was already fabricated on Tiny Tapeout `TTSKY25a` and includes 16 interrupt inputs). Starting from a verified core lets contributors focus immediately on the two skills that dominate real industry chip design: **pre-silicon verification** and **peripheral / SoC integration**.
 
 The core was integrated into `src/tinyQV/` in November 2026 along with its existing verification baseline, which passes completely in the repository:
 

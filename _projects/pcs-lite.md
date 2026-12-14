@@ -16,7 +16,7 @@ specs:
   Die area: 1 × 1 tile
   Clocks: 66 MHz / 10 MHz
   Coding: 8b/10b SerDes
-  Standard cells: "2,458"
+  Total instances: "2,458 (incl. fill, tap)"
   Core utilisation: 76.31 %
   Wire length: 23,782 µm
   RTL: Verilog
@@ -72,5 +72,5 @@ Hardened in **SKY130** on a single 1 × 1 tile (17,955 µm² die area), PCS Lite
 
 Two bring-up paths are prepared in the repository for when TTSKY26b silicon arrives:
 
-1. **Standalone MicroPython bring-up** on the Tiny Tapeout demo board's RP2040 (`pcs_lite_clocks.py`, `post_sil_test.py`, `encoder.py`), driving both clocks at low kHz to verify TX serialization, LTSSM bus turnaround and RX 8b/10b decoding with no external hardware.
+1. **Standalone MicroPython bring-up** on the Tiny Tapeout demo board's microcontroller (`pcs_lite_clocks.py`, `post_sil_test.py`, `encoder.py`), driving both clocks at low kHz to verify TX serialization, LTSSM bus turnaround and RX 8b/10b decoding with no external hardware.
 2. **At-speed 66 MHz validation** interfacing the demo board with a 3.3 V FPGA over a shared ground to exercise live 66 MHz / 10 MHz asynchronous link transfers.

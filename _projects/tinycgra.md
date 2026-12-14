@@ -93,6 +93,8 @@ Packing a reconfigurable mesh into a single 1 × 1 tile (17,955 µm² die area, 
 | Antenna diodes | 4 | 0.17 % |
 | **Total instances** | **2,315** | **100 %** |
 
+The 2,315 placed instances include 779 fill cells. The remaining 1,536, which include the 225 tap cells, are the count compared in the [TTSKY26b post](/blog/ttsky26b-tapeouts/).
+
 ## Verification
 
 The design was verified using **Cocotb** alongside a **Python reference model**. The Python model generates configuration bitstreams and calculates the expected cycle-by-cycle behavior of the PE mesh. The RTL testbench then loads the same configurations and compares the hardware outputs against the model.

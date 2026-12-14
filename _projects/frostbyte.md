@@ -1,7 +1,7 @@
 ---
 title: "Frostbyte"
 slug: frostbyte
-summary: "A cryogenic 10–20 GHz ultra-low-noise amplifier (ULNA) for millimeter-wave qubit readout, modeled in MATLAB/Simulink ahead of SiGe HBT BiCMOS design."
+summary: "A cryogenic 10–20 GHz ultra-low-noise amplifier (ULNA) for microwave qubit readout, modeled in MATLAB/Simulink ahead of SiGe HBT BiCMOS design."
 status: concept
 date: 2026-10-18
 featured: false
@@ -18,7 +18,7 @@ specs:
   Leads: Christoph Kassir, Muhammad
 ---
 
-Frostbyte is an RF and cryogenic analog IC project designing an **ultra-low-noise amplifier (ULNA)** for quantum readout chains. Millimeter-wave qubits operating at **20 mK** give off very weak readout signals close to the noise floor. A cryogenic SiGe LNA at an intermediate **0.8 K** stage has to amplify them while adding as little noise and dissipating as little power as possible, before down-conversion and digitization at room temperature (300 K).
+Frostbyte is an RF and cryogenic analog IC project designing an **ultra-low-noise amplifier (ULNA)** for quantum readout chains. Qubits operating at **20 mK** give off very weak microwave readout signals close to the noise floor. A cryogenic SiGe LNA at an intermediate **0.8 K** stage has to amplify them while adding as little noise and dissipating as little power as possible, before down-conversion and digitization at room temperature (300 K).
 
 Frostbyte is also one of the first UofT ASIC projects to use a closed-source industry process node alongside open-source silicon: the team is working with **Prof. Liscidini** and CMC Microsystems to arrange academic access to **Cadence Virtuoso** and a **SiGe HBT BiCMOS** PDK.
 

@@ -18,7 +18,7 @@ Any student can join as a member and work on whichever initiatives interest them
 
 ## Teams and open roles
 
-Beyond our ten active [hardware and chip projects]({{ '/projects/' | relative_url }}), we have non-technical and operations teams that need no chip design experience:
+Beyond SimProc's bring-up and our nine other active [hardware and chip projects]({{ '/projects/' | relative_url }}), we have non-technical and operations teams that need no chip design experience:
 
 - **Event & community teams** — IC Hackathon Planning Team, CanMUX Conference Team, Merch Team and UGC Content Team
 - **Operations & directorships** — Treasurer, Secretary, Webmaster and Sponsorship Team, recruited on a rolling basis

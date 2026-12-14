@@ -20,7 +20,7 @@ specs:
   Directors: Yiou, Saptarshi Talukdar, Hridhay
 ---
 
-Protocol Emulator (**PEm**) is a small, open-source programmable ASIC that implements digital communication protocols (UART, SPI, I2C, or custom undocumented buses) in firmware rather than fixed-function hardware blocks. Inspired by the **Jane Street Protocol Emulator ASIC Challenge** (January 18, 2027 submission deadline) and the Raspberry Pi RP2040's PIO subsystem, PEm provides a custom instruction set built around deterministic GPIO reads and writes, cycle counting, branching and tightly controlled pin latency.
+Protocol Emulator (**PEm**) is a small, open-source programmable ASIC that implements digital communication protocols (UART, SPI, I2C, or custom undocumented buses) in firmware rather than fixed-function hardware blocks. Built for the **Jane Street Protocol Emulator ASIC Challenge** (January 18, 2027 submission deadline) and inspired by the Raspberry Pi RP2040's PIO subsystem, PEm provides a custom instruction set built around deterministic GPIO reads and writes, cycle counting, branching and tightly controlled pin latency.
 
 Because its protocols are firmware, PEm stays useful in the field when a new or undocumented protocol turns up, which an ASIC with hardcoded peripherals does not. That suits it to hardware bring-up, bus debugging, reverse engineering and teaching.
 

@@ -24,7 +24,7 @@ Since opening membership to anyone at U of T with no prior tapeout experience re
 
 ## Ten projects on the bench and in design
 
-Our first chip, **[SimProc](/projects/simproc/)**, has just come back from SkyWater on its Tiny Tapeout demo board, and post-silicon bring-up has started. **[tinyCGRA](/projects/tinycgra/)** and **[PCS Lite](/projects/pcs-lite/)** are still in fabrication on `TTSKY26b`. Project leads also presented nine active hardware designs across digital, analog, mixed-signal, RF and power work:
+Our first chip, **[SimProc](/projects/simproc/)**, has just come back from SkyWater on its Tiny Tapeout demo board, and post-silicon bring-up has started. **[tinyCGRA](/projects/tinycgra/)** and **[PCS Lite](/projects/pcs-lite/)** are still in fabrication on `TTSKY26b`. Project leads also presented the other nine active hardware designs, across digital, analog, mixed-signal, RF and power work:
 
 | Project | Track | What it is |
 |---|---|---|
@@ -32,7 +32,7 @@ Our first chip, **[SimProc](/projects/simproc/)**, has just come back from SkyWa
 | [HART-1](/projects/hart-1/) | Digital · Flagship | Crowd-sourced RISC-V microcontroller built on TinyQV with student-contributed peripherals |
 | [ASIC Zoo](/projects/asic-zoo/) | Analog · Flagship | Up to twelve student-designed SKY130 analog circuits sharing one multiplexed chip |
 | [CrossWalk](/projects/crosswalk/) | Mixed-signal | 8-bit, 400 kS/s SAR ADC on SKY130A targeting Tiny Tapeout in May 2027 |
-| [Frostbyte](/projects/frostbyte/) | RF · Cryo | 10–20 GHz ultra-low-noise cryogenic amplifier for 0.8 K qubit readout |
+| [Frostbyte](/projects/frostbyte/) | RF · Cryo | 10–20 GHz ultra-low-noise amplifier for qubit readout, cooled to 0.8 K |
 | [Andromeda](/projects/andromeda/) | Digital | 4-wide out-of-order superscalar RV32 + FP RISC-V processor |
 | [PulseGPU (openGPU)](/projects/pulsegpu/) | Digital · FPGA | Open-source OpenGL 1.5 FPGA GPU (119 FPS in Quake II at 1080p), heading to OpenGL 2.1 |
 | [Chipalooza Buck Converter](/projects/chipalooza-buck/) | Power · SKY130 | Integrated COT synchronous buck converter IP alongside new KLayout/XSchem EDA tools |
@@ -43,7 +43,7 @@ If you have a chip idea of your own, the **Design Kompetition** accepts project 
 
 ## New teams and open roles
 
-Not every role involves writing Verilog or drawing polygons. At the GM we opened four new subteams and four core operations roles, all open to any student through our [Discord]({{ site.organisation.discord }}):
+Not every role involves writing Verilog or drawing polygons. At the GM we opened five new subteams and four core operations roles, all open to any student through our [Discord]({{ site.organisation.discord }}):
 
 - **SimProc Bring-up Team** — power up, script and characterize our first physical silicon (see our [bring-up announcement](/blog/simproc-silicon-back/)).
 - **Hackathon Planning Team** — organizing IC Hackathon 2027 for Winter Reading Week (Feb 15–19, 2027) on St. George campus.

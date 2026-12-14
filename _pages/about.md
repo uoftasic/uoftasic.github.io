@@ -84,6 +84,6 @@ We have grown to over 100 registered undergraduate members. Our first processor,
 has returned from the fab for bring-up.
 [tinyCGRA]({{ '/projects/tinycgra/' | relative_url }}) and
 [PCS Lite]({{ '/projects/pcs-lite/' | relative_url }}) followed on **TTSKY26b** and are
-still in fabrication. Nine more hardware projects are in active design.
+still in fabrication. Nine more hardware projects are in progress.
 
 Interested in joining? See [Get involved]({{ '/join/' | relative_url }}).
