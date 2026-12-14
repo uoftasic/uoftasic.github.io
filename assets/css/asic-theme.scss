@@ -309,11 +309,9 @@ a { color: var(--blue); }
 }
 
 .rail__title {
-  font-family: var(--mono);
-  font-size: 9.5px;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
   color: var(--ink);
   padding-bottom: 8px;
   border-bottom: 1px solid var(--rule);
@@ -336,10 +334,8 @@ a { color: var(--blue); }
 }
 
 .rail__list dt {
-  font-family: var(--mono);
-  font-size: 9.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 13px;
+  line-height: 1.4;
   color: var(--ink-3);
   margin: 0 0 2px;
 }
@@ -477,12 +473,13 @@ a { color: var(--blue); }
   margin: 46px 0 2px;
   border-bottom: 2px solid var(--ink);
 
+  /* A real heading, sized above the 21px row titles it introduces. */
   h2 {
-    font-weight: 700;
+    font-weight: 800;
     font-variation-settings: "wdth" 100;
-    font-size: 13px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-size: 28px;
+    line-height: 1.1;
+    letter-spacing: -0.022em;
     margin: 0;
   }
 
@@ -650,10 +647,7 @@ a { color: var(--blue); }
 
 .postnav__label {
   display: block;
-  font-family: var(--mono);
-  font-size: 9.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-size: 13px;
   color: var(--ink-3);
   margin-bottom: 5px;
 }
@@ -684,12 +678,10 @@ a { color: var(--blue); }
 
 .footer__col {
   h2 {
-    font-family: var(--mono);
-    font-size: 9.5px;
-    font-weight: 500;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: #8FA3C4;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #fff;
     margin: 0 0 12px;
   }
   ul { list-style: none; margin: 0; padding: 0; }
@@ -759,6 +751,7 @@ a { color: var(--blue); }
   .prose { font-size: 16.5px; }
   .prose h2 { font-size: 20px; }
   .sechead { margin-top: 36px; }
+  .sechead h2 { font-size: 24px; }
   .row__meta { justify-self: start; }
 }
 
