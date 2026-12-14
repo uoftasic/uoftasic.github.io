@@ -37,5 +37,3 @@ Building millimetre-wide power switches, matched feedback networks and mixed-sig
 
 - **Power MOSFET generators** in [uoftasic/klayout-tools](https://github.com/uoftasic/klayout-tools) (`designs/buck/`), generating both conventional multi-finger switches (`PWR_FINGER`, e.g., 2,000 µm PMOS and 1,000 µm NMOS devices with Metal 2/3 source-drain buses) and lower-parasitic **WaffleFET** (`HW_FET`) power transistors, verified with DRC, LVS and extracted-layout simulations on SKY130A and GF180MCU-D.
 - **Schematic-driven custom layout** (`klayout-tools`, `klayout-magic-pcells`, `xschem-tools`) adding XSchem schematic import, ratsnest flight lines, live DRC overlays, common-centroid matched arrays and integrated RTL hardening inside KLayout.
-
-See our [open-source analog EDA tooling write-up](/blog/open-source-analog-eda-tooling/) for details on the tool suite and how to get involved as a designer or beta tester.

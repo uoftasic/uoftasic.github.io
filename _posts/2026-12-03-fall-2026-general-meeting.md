@@ -46,15 +46,15 @@ Got a chip idea of your own? Our **Design Kompetition** accepts project proposal
 Not every contribution requires writing Verilog or drawing polygons. At the GM we opened four new subteams and four core operations roles — all open to any student via our [Discord]({{ site.organisation.discord }}):
 
 - **SimProc Bring-up Team** — power up, script and characterize our first physical silicon (see our [bring-up announcement](/blog/simproc-silicon-back/)).
-- **Hackathon Planning Team** — organizing [IC Hackathon 2027](/blog/ic-hackathon-2027/) for Winter Reading Week (Feb 15–19, 2027) on St. George campus.
-- **CanMUX Conference Team** — building the [Canadian Microelectronics Undergraduate eXpo](/blog/canmux-2027/) with UWaterloo, York and UCalgary for Summer 2027 in Toronto.
+- **Hackathon Planning Team** — organizing IC Hackathon 2027 for Winter Reading Week (Feb 15–19, 2027) on St. George campus.
+- **CanMUX Conference Team** — building the Canadian Microelectronics Undergraduate eXpo with UWaterloo, York and UCalgary for Summer 2027 in Toronto.
 - **Merch Team (`#merch`)** — design team apparel and gear over the winter break; members vote in late January, and designers earn a **$50 commission** for every design selected for production.
 - **UGC Content Team (`#content`)** — producing approachable 16:9 explainers, 9:16 shorts and weekly IC memes inspired by 3Blue1Brown and Veritasium.
 - **Core operations roles** — **Treasurer** (~4 hr/wk), **Secretary** (~4 hr/wk), **Webmaster** (~3 hr/wk across `uoftasic.com` and `edu.uoftasic.com`), and **Sponsorship Team** (~3 hr/wk managing industry partnerships).
 
 ## Education and tooling
 
-We also walked through our self-paced curriculum at [edu.uoftasic.com](https://edu.uoftasic.com) — now up to **12 live open-source courses** across Core, Analog and Digital tracks, supported by the [UofT ASIC Workbench](/blog/open-source-ic-education/) — as well as the custom [open-source analog EDA tooling](/blog/open-source-analog-eda-tooling/) built by members this fall.
+We also walked through our self-paced curriculum at [edu.uoftasic.com](https://edu.uoftasic.com) — now up to **12 live open-source courses** across Core, Analog and Digital tracks, supported by the UofT ASIC Workbench — as well as the custom open-source analog EDA tooling built by members this fall.
 
 ## Guest spotlights
 
