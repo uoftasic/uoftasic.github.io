@@ -1,8 +1,8 @@
 ---
 title: "SimProc"
 slug: simproc
-summary: "An 8-bit processor programmable over UART, taped out on the Tiny Tapeout TTSKY25b shuttle."
-status: taped-out
+summary: "An 8-bit processor programmable over UART, taped out on the Tiny Tapeout TTSKY25b shuttle and now back from the fab for bring-up."
+status: silicon-back
 date: 2025-11-10
 featured: true
 render: /assets/projects/simproc-die.png     # card + spec rail
@@ -65,4 +65,8 @@ from FPGA work will see *9,199 cells* and reasonably expect nine thousand cells 
 | Buffers | 443 | 4.81 % |
 | Inverters | 42 | 0.46 % |
 
-The shuttle went to fabrication after submission, with chips expected back in May 2026.
+## Silicon bring-up
+
+SimProc returned from fabrication in late 2026 on its Tiny Tapeout ETR demo board, becoming the team's first physical chip on the lab bench. Bring-up is now underway through the **SimProc Bring-up Team**, covering board inspection and power-rail current checks (~180–200 mA over USB-C), Tiny Tapeout factory self-test, on-chip mux selection, automated test scripts on the board's RP2350 MicroPython SDK and TT Commander, functional UART program verification against simulation, and clock-speed and power characterization.
+
+We are also setting up a locally hosted remote test bench so members can select SimProc and run programs on real silicon directly from a browser. Results and bring-up lessons feed directly into [HART-1](/projects/hart-1/) and future tapeouts.

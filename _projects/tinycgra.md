@@ -1,10 +1,10 @@
 ---
 title: "tinyCGRA"
 slug: tinycgra
-summary: "A configurable 2×2 coarse-grained reconfigurable array with serial configuration, implemented in SystemVerilog for Tiny Tapeout."
+summary: "A 2 × 2 coarse-grained reconfigurable array of 8-bit processing elements with serial configuration, taped out on Tiny Tapeout TTSKY26b."
 status: taped-out
 date: 2026-05-18
-featured: true
+featured: false
 render: /assets/projects/tinycgra-die.png
 hero: /assets/projects/tinycgra-hero.png
 pdk: SKY130
@@ -12,16 +12,20 @@ image: /assets/projects/tinycgra-og.png
 repo: https://github.com/uoftasic/ttsky-verilog-tinyCGRA
 authors: "Rikuto Ide"
 specs:
-    Shuttle: TTSKY26b
-    Die area: 1 × 1 tile
-    Clock: 30 MHz
-    Processing elements: 4
-    Data width: 8 bit
-    Configuration: 24 bit serial
-    RTL: SystemVerilog
-    Flow: OpenLane / LibreLane
-    Verification: Cocotb + Python model
-    Top module: tt_um_tinycgra
+  Shuttle: TTSKY26b
+  Die area: 1 × 1 tile
+  Architecture: 2 × 2 PE mesh
+  Data width: 8 bit
+  ALU operations: add · sub · mul
+  Configuration: 24-bit serial bitstream
+  Total instances: "2,315 (incl. fill, tap)"
+  Core utilisation: 87.75 %
+  Wire length: 42,350 µm
+  RTL: SystemVerilog
+  Flow: OpenLane / LibreLane
+  Verification: cocotb + Python model
+  Top module: tt_um_tinycgra
+  Author: Rikuto Ide
 ---
 
 tinyCGRA is a small **coarse-grained reconfigurable array (CGRA)** designed for Tiny Tapeout. The taped-out design contains a 2 x 2 mesh of four 8-bit processing elements (PEs), with each PE configured through a serial 6-bit configuration word.
@@ -72,6 +76,22 @@ The design separates configuration from execution using `config_mode`. Once conf
 | `uio[7]`  | XOR debug mode              |
 
 The input byte on `ui[7:0]` is captured when `load_input` is asserted and subsequently drives both the north and west boundaries of the PE array. `uio[4:3]` selects which of the four PE outputs is presented on `uo_out`. In debug XOR mode, `uo_out` instead reports `PE00 ^ PE01 ^ PE10 ^ PE11`.
+
+## Physical implementation
+
+Packing a reconfigurable mesh into a single 1 × 1 tile (17,955 µm² die area, 16,493 µm² core area) pushed core utilisation to **87.75 %** with zero DRC or antenna violations and **42,350 µm** of routed wire across 10,933 vias.
+
+| Cell class | Count | Share |
+|---|---:|---:|
+| Multi-input combinational | 1,086 | 46.91 % |
+| Fill | 779 | 33.65 % |
+| Tap | 225 | 9.72 % |
+| Timing-repair buffers | 114 | 4.92 % |
+| Sequential (flip-flops) | 69 | 2.98 % |
+| Inverters | 23 | 0.99 % |
+| Clock & logic buffers | 15 | 0.65 % |
+| Antenna diodes | 4 | 0.17 % |
+| **Total instances** | **2,315** | **100 %** |
 
 ## Verification
 
